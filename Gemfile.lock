@@ -2,7 +2,7 @@ GEM
   remote: https://rubygems.org/
   specs:
     base64 (0.3.0)
-    connection_pool (3.0.2)
+    connection_pool (3.0.3)
     dotenv (3.2.0)
     honeybadger (6.10.2)
       logger
@@ -27,9 +27,9 @@ GEM
       rack (>= 3.0.0)
     rackup (2.3.1)
       rack (>= 3)
-    redis (6.0.0)
-      redis-client (= 0.30.1)
-    redis-client (0.30.1)
+    redis (6.1.1)
+      redis-client (= 0.31.0)
+    redis-client (0.31.0)
       connection_pool
     sinatra (4.2.2)
       logger (>= 1.6.0)
